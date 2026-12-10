@@ -1,0 +1,43 @@
+export const SITE_CONFIG = {
+  businessName: 'Summit Roofing Pro',
+  tagline: 'Dallas-Fort Worth Premier Residential & Commercial Roofing',
+  location: 'Dallas, Texas',
+  address: '2450 N Stemmons Fwy, Suite 310, Dallas, TX 75207',
+  whatsappNumberDisplay: '+92 347 195 5507',
+  whatsappNumberRaw: '+923471955507',
+  whatsappDigits: '923471955507',
+  whatsappBaseUrl: 'https://wa.me/923471955507',
+  phoneHref: 'tel:+923471955507',
+  email: 'estimates@summitroofingpro.com',
+  hours: 'Mon - Sat: 7:00 AM - 7:00 PM CST',
+  emergencyNote: '24/7 Emergency Storm Response Across DFW',
+  licenseBadge: 'Licensed & Insured TX Roofing Contractor | RCAT Member',
+  serviceAreas: [
+    'Dallas',
+    'Plano',
+    'Frisco',
+    'McKinney',
+    'Irving',
+    'Arlington',
+    'Highland Park',
+    'University Park',
+    'Garland',
+    'Richardson',
+    'Fort Worth',
+    'Coppell',
+  ],
+  trustStats: [
+    { value: '15+', label: 'Years Serving Dallas-TX' },
+    { value: '3,400+', label: 'Roofs Installed & Restored' },
+    { value: '4.9/5', label: 'Verified Homeowner Rating' },
+    { value: '25-Yr', label: 'Workmanship Warranty' },
+  ],
+};
+
+export const NAV_LINKS = [
+  { label: 'Home', path: '/' },
+  { label: 'About Us', path: '/about' },
+  { label: 'Services', path: '/services' },
+  { label: 'Projects', path: '/projects' },
+  { label: 'Contact Us', path: '/contact' },
+];

@@ -1,0 +1,98 @@
+export const PROJECTS = [
+  {
+    id: 'highland-park-shingle',
+    title: 'Class 4 Architectural Shingle Replacement',
+    category: 'Roof Replacement',
+    location: 'Highland Park, Dallas, TX',
+    material: 'GAF Timberline ArmorShield II — Charcoal',
+    size: '4,200 sq. ft.',
+    duration: '2 Days',
+    image: '/images/hero-home.jpg',
+    summary:
+      'Full tear-off and Class 4 impact-resistant architectural shingle upgrade with black ridge vents and upgraded copper-tone valley flashing.',
+  },
+  {
+    id: 'frisco-standing-seam',
+    title: 'Matte Black Standing-Seam Metal Roof',
+    category: 'Roof Installation',
+    location: 'Frisco, TX',
+    material: '24-Gauge Kynar 500 Matte Black Steel',
+    size: '3,850 sq. ft.',
+    duration: '4 Days',
+    image: '/images/metal-roof-project.jpg',
+    summary:
+      'Custom standing-seam metal roof installation engineered for 140 MPH wind uplift resistance and dramatic curb appeal.',
+  },
+  {
+    id: 'irving-tpo-commercial',
+    title: '60-Mil White TPO Commercial Roof System',
+    category: 'Commercial Roofing',
+    location: 'Las Colinas, Irving, TX',
+    material: 'Carlisle Sure-Weld 60-Mil TPO',
+    size: '28,000 sq. ft.',
+    duration: '6 Days',
+    image: '/images/commercial-roof.jpg',
+    summary:
+      'High-reflectivity TPO membrane overlay with tapered polyiso insulation crickets and custom welded HVAC curb flashings.',
+  },
+  {
+    id: 'plano-hail-restoration',
+    title: 'Post-Hail Storm Damage Full Restoration',
+    category: 'Storm Damage Repair',
+    location: 'West Plano, TX',
+    material: 'Owens Corning Duration Storm + Ridge System',
+    size: '3,100 sq. ft.',
+    duration: '1 Day',
+    image: '/images/storm-damage.jpg',
+    summary:
+      'Complete hail-impact documentation, adjuster walk-through, decking reinforcement, and full storm restoration covered seamlessly.',
+  },
+  {
+    id: 'mckinney-precision-install',
+    title: 'New Custom Home Roof & Ventilation',
+    category: 'Roof Installation',
+    location: 'McKinney, TX',
+    material: 'CertainTeed Landmark PRO — Moire Black',
+    size: '3,450 sq. ft.',
+    duration: '2 Days',
+    image: '/images/roof-installation.jpg',
+    summary:
+      'Balanced intake/exhaust ventilation design paired with heavyweight dimensional shingles for superior Texas summer cooling.',
+  },
+  {
+    id: 'lakewood-seamless-gutters',
+    title: '6" Matte Black Seamless Gutters & Guards',
+    category: 'Gutter Installation',
+    location: 'Lakewood, Dallas, TX',
+    material: '.032 Seamless Aluminum + Stainless Micro-Mesh',
+    size: '285 Linear Ft.',
+    duration: '1 Day',
+    image: '/images/gutter-installation.jpg',
+    summary:
+      'Custom extruded 6-inch seamless gutters and oversized 3x4 downspouts designed to protect the home perimeter during cloudbursts.',
+  },
+  {
+    id: 'richardson-flashing-repair',
+    title: 'Chimney Flashing & Valley Leak Restoration',
+    category: 'Roof Repair',
+    location: 'Richardson, TX',
+    material: 'Galvanized Step Flashing & Ice/Water Shield',
+    size: 'Targeted Repair',
+    duration: '4 Hours',
+    image: '/images/roof-repair.jpg',
+    summary:
+      'Eliminated recurring chimney corner leaks by rebuilding rotten framing, installing step-and-counter flashing, and matching shingles.',
+  },
+  {
+    id: 'dallas-crew-quality',
+    title: 'DFW Residential Roof & Exterior Protection',
+    category: 'Roof Replacement',
+    location: 'North Dallas, TX',
+    material: 'Class 4 Impact System + Fascia Upgrade',
+    size: '2,900 sq. ft.',
+    duration: '1 Day',
+    image: '/images/about-team.jpg',
+    summary:
+      'Dedicated Summit Roofing Pro crew delivering a single-day tear-off, full synthetic underlayment upgrade, and spotless cleanup.',
+  },
+];
